@@ -1,0 +1,19 @@
+{
+  // Rojo project configuration for the Grow_a_Garden game.
+  // Maps source folders to Roblox services so that code can be synced into
+  // Roblox Studio using the Rojo plugin.  See https://github.com/rojo-rbx/rojo
+  // for more information.
+  "name": "Grow_a_Garden",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$path": "src/ReplicatedStorage"
+    },
+    "ServerScriptService": {
+      "$path": "src/ServerScriptService"
+    },
+    "StarterGui": {
+      "$path": "src/StarterGui"
+    }
+  }
+}
